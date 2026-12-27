@@ -1,55 +1,69 @@
 <div align="center">
 
-# Madhan
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0f172a,100:2563eb&text=Madhan&fontColor=ffffff&fontSize=54&fontAlignY=40&desc=Software%20Developer&descColor=cbd5e1&descSize=18&descAlignY=60" width="100%" alt="Madhan, Software Developer" />
 
-### Developer • Problem Solver • Lifelong Learner
+<p>
+  Building reliable software with clean code and strong fundamentals.
+</p>
 
-[![GitHub followers](https://img.shields.io/github/followers/Madhan-git3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Madhan-git3?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=Madhan-git3&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)](https://github.com/Madhan-git3)
+<p>
+  <a href="https://github.com/Madhan-git3?tab=followers"><img src="https://img.shields.io/github/followers/Madhan-git3?style=flat-square&logo=github&logoColor=white&labelColor=0f172a&color=2563eb" alt="GitHub followers" /></a>
+  <a href="https://github.com/Madhan-git3?tab=repositories"><img src="https://img.shields.io/github/stars/Madhan-git3?style=flat-square&logo=github&logoColor=white&labelColor=0f172a&color=2563eb&label=stars" alt="GitHub stars" /></a>
+</p>
 
 </div>
 
-## 👋 About
+---
 
-I am Madhan, a software developer focused on building practical, reliable solutions and continuously improving my craft.
+## About
 
-- 🔭 Building useful software and strengthening my engineering fundamentals
-- 🌱 Learning, experimenting, and sharing what I discover
-- 🤝 Open to collaboration and meaningful projects
-- 💬 Happy to discuss software development and problem solving
+I'm a software developer who values readable code, sound design, and getting the fundamentals right. I enjoy breaking problems down, understanding why a solution works, and turning that into software that is simple to use and maintain.
 
-## 🧰 Technology Stack
+## Current Focus
+
+| Area | What I'm working on |
+| :--- | :--- |
+| **Data Structures & Algorithms** | Problem solving, complexity analysis, and clean implementations |
+| **Python** | Writing idiomatic code and using the standard library well |
+| **Machine Learning** | Core concepts and model evaluation with scikit-learn |
+
+## Tech Stack
 
 <div align="center">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,git,github,linux,vscode&perline=6" alt="Technology stack" />
 
 </div>
 
-## 📊 GitHub Dashboard
+## GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Madhan-git3&show_icons=true&theme=transparent&hide_border=true&title_color=2563eb&icon_color=2563eb&text_color=334155" alt="GitHub stats" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Madhan-git3&theme=transparent&hide_border=true&ring=2563eb&fire=2563eb&currStreakLabel=2563eb" alt="Contribution streak" />
+<a href="https://github.com/Madhan-git3">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Madhan-git3&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000&title_color=60a5fa&icon_color=60a5fa" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Madhan-git3&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=2563eb&icon_color=2563eb" alt="GitHub stats" />
+  </picture>
+</a>
+<a href="https://github.com/Madhan-git3?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-git3&layout=compact&theme=github_dark&hide_border=true&bg_color=00000000&title_color=60a5fa" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Madhan-git3&layout=compact&theme=default&hide_border=true&bg_color=00000000&title_color=2563eb" alt="Top languages" />
+  </picture>
+</a>
 
 </div>
 
-## 📈 Activity
+## Connect
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Madhan-git3&theme=github-compact&hide_border=true&area=true&custom_title=Madhan's%20Contribution%20Activity" alt="Contribution graph" />
+<a href="https://github.com/Madhan-git3"><img src="https://img.shields.io/badge/GitHub-Madhan--git3-0f172a?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+<!-- Add more when ready:
+<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-2563eb?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-Contact-0f172a?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+-->
 
 </div>
 
-## 🤝 Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Madhan--git3-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Madhan-git3)
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:2563eb,100:0f172a&section=footer" width="100%" alt="" />
